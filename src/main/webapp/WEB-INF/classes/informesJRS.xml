@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+    <entry key="url">http://localhost:8080/jasperserver/rest_v2/reports/prova_Edu</entry>
+    <entry key="user">jasperadmin</entry>
+    <entry key="password">jasperadmin</entry>
+</properties>

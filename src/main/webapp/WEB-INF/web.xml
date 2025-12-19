@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+   xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+   version="5.0">
+    <session-config>
+        <session-timeout>
+            30
+        </session-timeout>
+    </session-config>
+    
+    <servlet>
+    <servlet-name>UploadFotoComponentServlet</servlet-name>
+    <servlet-class>servlets.UploadFotoComponentServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>UploadFotoComponentServlet</servlet-name>
+    <url-pattern>/UploadFotoComponent</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>UploadFotoProducte</servlet-name>
+    <servlet-class>servlets.UploadFotoProducteServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>UploadFotoProducte</servlet-name>
+    <url-pattern>/UploadFotoProducte</url-pattern>
+</servlet-mapping>
+
+</web-app>
